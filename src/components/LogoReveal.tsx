@@ -34,7 +34,7 @@ export function LogoReveal({
         }`}
       >
         <Image
-          src="/images/logo/we-one-logo.png"
+          src="/images/logo/we-one-logo.webp"
           alt={`${brandTitle} – ${tagline}`}
           fill
           priority

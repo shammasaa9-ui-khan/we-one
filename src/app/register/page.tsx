@@ -20,7 +20,7 @@ export default function RegisterPage() {
 
           <div className="mx-auto mt-4 relative h-36 w-36 overflow-hidden rounded-lg border border-[#D9AD51]/50 bg-white p-1.5 shadow-inner">
             <Image
-              src="/images/decorations/register-qr-v2.jpg"
+              src="/images/decorations/register-qr-v2.webp"
               alt="WE ONE 1.0 Event Registration QR Code"
               fill
               sizes="144px"

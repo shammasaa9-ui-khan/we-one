@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { RotateCcw } from "lucide-react";
 import type { InvitationContent } from "@/types/invitation";
 import { leftDoorVariants, rightDoorVariants } from "@/lib/animations";
 import { useDoorAnimation } from "@/hooks/useDoorAnimation";
@@ -102,18 +101,25 @@ export function DoorAnimation({ content }: DoorAnimationProps) {
       {/* Close / Replay Door Control */}
       <AnimatePresence>
         {isOpen && (
-          <motion.button
-            type="button"
+          <motion.a
+            href="https://seabrand.in"
+            target="_blank"
+            rel="noopener noreferrer"
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 8 }}
             transition={{ duration: 0.4, delay: 0.8 }}
-            onClick={closeDoors}
-            className="absolute bottom-5 z-30 inline-flex items-center gap-2 rounded-full border border-[#c8a96a]/40 bg-[#fcfaf5]/90 px-4 py-1.5 font-serif text-xs uppercase tracking-[0.18em] text-[#5c6340] shadow-sm backdrop-blur-sm transition-colors hover:bg-[#f3ede0] hover:text-[#3f4628] cursor-pointer"
+            className="absolute bottom-12 z-30 inline-flex items-center gap-2 rounded-full border border-[#c8a96a]/40 bg-[#fcfaf5]/90 px-4 py-1.5 font-serif text-xs uppercase tracking-[0.18em] text-[#5c6340] shadow-sm backdrop-blur-sm transition-colors hover:bg-[#f3ede0] hover:text-[#3f4628] cursor-pointer"
           >
-            <RotateCcw className="h-3.5 w-3.5" />
+            <Image
+              src="/images/logo/seabrand-icon.webp"
+              alt={content.closePrompt}
+              width={32}
+              height={32}
+              className="h-8 w-8 object-contain"
+            />
             {content.closePrompt}
-          </motion.button>
+          </motion.a>
         )}
       </AnimatePresence>
     </div>

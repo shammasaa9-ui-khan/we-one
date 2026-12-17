@@ -24,7 +24,7 @@ export function PageTransition({
     >
       {showBackground && (
         <Image
-          src="/images/invitation/card-bg.jpg"
+          src="/images/invitation/card-bg.webp"
           alt=""
           fill
           priority

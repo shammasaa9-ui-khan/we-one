@@ -56,7 +56,7 @@ export function QrRegisterModal() {
 
             <div className="relative mt-2 h-44 w-44 overflow-hidden rounded-lg border border-[#D9AD51]/50 bg-white p-2 shadow-inner">
               <Image
-                src="/images/decorations/register-qr-v2.jpg"
+                src="/images/decorations/register-qr-v2.webp"
                 alt="Scan Here to Register Now QR Code"
                 fill
                 sizes="176px"

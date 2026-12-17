@@ -4,7 +4,7 @@ export const invitationData: InvitationContent = {
   brandTitle: "WE ONE",
   tagline: "LET HER SHINE",
   openPrompt: "Tap to Open",
-  closePrompt: "Close Doors",
+  closePrompt: "SEABRAND AI",
   heading: "CORDIALLY INVITES YOU",
   subheading: "A DAY OF INSPIRATION, MOTIVATION & EMPOWERMENT PROGRAM",
   description:
@@ -16,7 +16,7 @@ export const invitationData: InvitationContent = {
       session: "MORNING SESSION",
       name: "JOSEPH ANNAMKUTTY JOSE",
       role: "Writer and Motivational Speaker.",
-      photoUrl: "/images/speakers/joseph.png",
+      photoUrl: "/images/speakers/joseph.webp",
       photoPosition: "object-[28%_15%]",
     },
     {
@@ -24,7 +24,7 @@ export const invitationData: InvitationContent = {
       session: "AFTERNOON SESSION",
       name: "AFLAH BIN MOHAMMED",
       role: "Entrepreneur, Psychologist, & Life Coach.",
-      photoUrl: "/images/speakers/aflah.png",
+      photoUrl: "/images/speakers/aflah.webp",
     },
   ],
   eventDetailsHeading: "EVENT DETAILS",
@@ -43,7 +43,7 @@ export const invitationData: InvitationContent = {
   instagramUrl: "https://www.instagram.com/weoneindiaofficial/",
   facebookUrl: "https://www.facebook.com/weoneindiaofficial/",
   assets: {
-    doorImage: "/images/decorations/doors-v2.jpg",
-    cardBackgroundImage: "/images/invitation/card-bg.jpg",
+    doorImage: "/images/decorations/doors-v2.webp",
+    cardBackgroundImage: "/images/invitation/card-bg.webp",
   },
 };
