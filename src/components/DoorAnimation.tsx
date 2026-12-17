@@ -19,7 +19,7 @@ export function DoorAnimation({ content }: DoorAnimationProps) {
     <div className="relative flex items-center justify-center h-dvh w-full overflow-hidden">
       {/* Full-frame vertical invitation matching the 9:16 reference */}
       <div
-        className="relative h-dvh w-full sm:w-auto sm:aspect-[9/16] max-w-full overflow-hidden bg-[#fcfaf5] shadow-[0_25px_70px_-15px_rgba(48,56,28,0.45)]"
+        className="relative h-dvh w-full sm:h-[82dvh] sm:max-h-[820px] sm:w-auto sm:aspect-[9/16] sm:max-w-[94vw] overflow-hidden bg-[#fcfaf5] shadow-[0_25px_70px_-15px_rgba(48,56,28,0.45)]"
         style={{ perspective: "1800px" }}
       >
         {/* Inner Invitation Card revealed behind the doors */}
