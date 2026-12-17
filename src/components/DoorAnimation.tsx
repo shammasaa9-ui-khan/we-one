@@ -64,7 +64,7 @@ export function DoorAnimation({ content }: DoorAnimationProps) {
                 fill
                 priority
                 sizes="(max-width: 640px) 100vw, 430px"
-                className="object-cover object-left select-none pointer-events-none"
+                className="object-fill select-none pointer-events-none"
               />
             </div>
             {/* Center seam highlight */}
@@ -90,7 +90,7 @@ export function DoorAnimation({ content }: DoorAnimationProps) {
                 fill
                 priority
                 sizes="(max-width: 640px) 100vw, 430px"
-                className="object-cover object-right select-none pointer-events-none"
+                className="object-fill select-none pointer-events-none"
               />
             </div>
             {/* Center seam highlight */}

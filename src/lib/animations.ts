@@ -1,7 +1,7 @@
 import type { Variants } from "framer-motion";
 
 export const DOOR_TIMING = {
-  duration: 1.8,
+  duration: 2.8,
   ease: [0.22, 1, 0.36, 1] as const,
   autoOpenDelayMs: 600,
 };
