@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-script: var(--font-script), cursive;
+}
+
+html,
+body {
+  background-color: #FFF9EC;
+  color: #64133F;
+  overflow-x: hidden;
+}
