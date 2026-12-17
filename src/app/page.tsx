@@ -4,7 +4,7 @@ import { invitationData } from "@/data/invitation";
 
 export default function HomePage() {
   return (
-    <PageTransition>
+    <PageTransition showBackground={false}>
       <DoorAnimation content={invitationData} />
     </PageTransition>
   );

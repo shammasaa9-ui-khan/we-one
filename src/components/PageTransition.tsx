@@ -7,11 +7,13 @@ import { motion } from "framer-motion";
 interface PageTransitionProps {
   children: ReactNode;
   className?: string;
+  showBackground?: boolean;
 }
 
 export function PageTransition({
   children,
   className = "",
+  showBackground = true,
 }: PageTransitionProps) {
   return (
     <motion.main
@@ -20,15 +22,17 @@ export function PageTransition({
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       className={`relative flex-1 w-full overflow-x-hidden bg-[#FFF9EC] text-[#4b562e] ${className}`}
     >
-      <Image
-        src="/images/invitation/card-bg.jpg"
-        alt=""
-        fill
-        priority
-        sizes="100vw"
-        aria-hidden="true"
-        className="pointer-events-none select-none object-cover object-center opacity-85"
-      />
+      {showBackground && (
+        <Image
+          src="/images/invitation/card-bg.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          aria-hidden="true"
+          className="pointer-events-none select-none object-cover object-center opacity-85"
+        />
+      )}
       {/* Soft luminous flash overlay on page transition */}
       <motion.div
         initial={{ opacity: 0.55 }}
