@@ -23,23 +23,15 @@ export function PageTransition({
       className={`relative flex-1 w-full overflow-x-hidden bg-[#FFF9EC] text-[#4b562e] ${className}`}
     >
       {showBackground && (
-        <>
-          <Image
-            src="/images/invitation/card-bg.jpg"
-            alt=""
-            fill
-            priority
-            sizes="100vw"
-            aria-hidden="true"
-            className="pointer-events-none select-none object-cover object-center opacity-85"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-4 sm:inset-6 z-0 rounded-sm border border-[#c8a96a]/30"
-          >
-            <div className="absolute inset-1.5 rounded-sm border border-[#c8a96a]/15" />
-          </div>
-        </>
+        <Image
+          src="/images/invitation/card-bg.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          aria-hidden="true"
+          className="pointer-events-none select-none object-cover object-center opacity-85"
+        />
       )}
       {/* Soft luminous flash overlay on page transition */}
       <motion.div

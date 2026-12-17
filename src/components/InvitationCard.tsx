@@ -33,8 +33,6 @@ export function InvitationCard({ content, isOpen }: InvitationCardProps) {
         className="object-cover object-center select-none pointer-events-none opacity-85"
       />
 
-      <FloralDecoration isOpen={isOpen} />
-
       <div className="relative z-10 flex h-full w-full flex-col items-center justify-center px-6 py-8 text-center text-[#64133F]">
         <LogoReveal
           brandTitle={content.brandTitle}
